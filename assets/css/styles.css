@@ -600,36 +600,11 @@ button {
 }
 
 /* ── Contact Section: Closing Action Block ───────────────── */
-#contact .sec-head { text-align: center; }
-
 .contact-stage {
   display: flex;
   flex-direction: column;
-  align-items: center;
-  gap: 32px;
-}
-
-.contact-primary {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 10px;
-}
-
-.contact-label {
-  font-size: var(--fs-meta);
-  font-weight: 600;
-  letter-spacing: 0;
-  color: var(--ink-3);
-}
-
-.contact-email-row {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 14px;
-  flex-wrap: wrap;
-  max-width: 100%;
+  align-items: flex-start;
+  gap: 20px;
 }
 
 .contact-email-link {
@@ -637,114 +612,44 @@ button {
   display: inline-flex;
   align-items: center;
   min-height: 48px;
-  font-size: var(--fs-h2);
+  font-size: var(--fs-display);
   font-weight: 700;
-  letter-spacing: -0.032em;
+  letter-spacing: -0.034em;
   line-height: 1.2;
   color: var(--ink);
   overflow-wrap: anywhere;
   transition: color 0.2s ease;
 }
 
-.contact-email-link::after {
-  content: '';
-  position: absolute;
-  left: 0;
-  right: 0;
-  bottom: 4px;
-  height: 2px;
-  background: var(--accent);
-  transform-origin: left center;
-  transform: scaleX(0);
-  transition: transform 0.28s var(--ease-out);
-}
-
-.contact-email-link:hover {
-  color: var(--accent);
-}
-
-.contact-email-link:hover::after {
-  transform: scaleX(1);
-}
-
-
-
-
-
-
-
-
+.contact-email-link:hover { color: var(--accent); }
 
 .contact-channels {
-  padding-top: 28px;
-  border-top: 1px solid var(--line);
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 16px;
-  width: 100%;
-  max-width: 560px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 28px;
 }
 
 .channel-link {
-  display: flex;
+  display: inline-flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-  min-height: 64px;
-  padding: 14px 20px;
-  border-radius: 14px;
-  background: #ffffff;
-  border: 1px solid var(--line);
-  transition: border-color 0.2s ease, transform 0.2s var(--ease-out);
-}
-
-.channel-link:hover {
-  border-color: var(--accent);
-  transform: translateY(-1px);
-}
-
-.channel-link:active {
-  transform: scale(0.985);
-}
-
-.channel-meta {
-  display: flex;
-  flex-direction: column;
-  gap: 2px;
-  min-width: 0;
-}
-
-.channel-meta .lk {
-  font-size: var(--fs-meta);
-  font-weight: 600;
-  color: var(--ink-3);
-}
-
-.channel-meta .val {
+  gap: 4px;
+  min-height: 44px;
   font-size: var(--fs-body);
   font-weight: 600;
-  letter-spacing: -0.015em;
-  color: var(--ink);
-  overflow-wrap: anywhere;
+  color: var(--ink-2);
   transition: color 0.2s ease;
 }
 
-.channel-link:hover .channel-meta .val {
-  color: var(--accent);
-}
+.channel-link:hover { color: var(--ink); }
 
 .channel-link .arrow {
   flex: none;
-  width: 18px;
-  height: 18px;
-  color: var(--ink-4);
-  transition: transform 0.24s var(--ease-out), color 0.2s ease;
+  width: 16px;
+  height: 16px;
+  transition: transform 0.24s var(--ease-out);
 }
 
-.channel-link:hover .arrow {
-  color: var(--accent);
-  transform: translate(2px, -2px);
-}
+.channel-link:hover .arrow { transform: translate(2px, -2px); }
 
 /* ── Footer ──────────────────────────────────────────────── */
 .foot {
@@ -919,21 +824,6 @@ button {
     flex-direction: column;
   }
 
-  .contact-stage {
-    gap: 24px;
-  }
-
-  .contact-email-row {
-    gap: 10px;
-  }
-
-
-  .contact-channels {
-    padding-top: 22px;
-    grid-template-columns: 1fr;
-    gap: 12px;
-  }
-
   .foot .wrap {
     flex-direction: column;
     gap: 6px;
@@ -973,7 +863,6 @@ button {
   .nav-indicator,
   .stack-col,
   .stack-col::before,
-  .contact-email-link::after,
   .channel-link,
   .channel-link .arrow {
     transition: none !important;
@@ -1021,8 +910,8 @@ button {
 
 .hero { flex-direction: column; align-items: stretch !important; justify-content: center; gap: 40px; }
 .r6-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 24px; }
-.r6 h1 em { font-style: normal; color: #1b6b73; }
-.r6-sub { margin-top: 16px; font-size: var(--fs-meta); color: var(--ink-3); }
+.r6 h1 em { font-style: normal; color: var(--ink-3); }
+.r6-sub { margin-top: 20px; font-size: var(--fs-lead); line-height: 1.6; color: var(--ink-2); }
 .r6-arrows { display: flex; gap: 8px; flex: none; }
 .r6-arrows button { width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--line-strong); font-size: 22px; line-height: 1; color: var(--ink-2); }
 .r6-row { display: flex; gap: 20px; overflow-x: auto; scroll-snap-type: x mandatory; padding-inline: max(var(--pad-x), calc((100vw - var(--w)) / 2 + var(--pad-x))); scroll-padding-inline: max(var(--pad-x), calc((100vw - var(--w)) / 2 + var(--pad-x))); scrollbar-width: none; }
