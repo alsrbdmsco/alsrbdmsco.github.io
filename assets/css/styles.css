@@ -1054,3 +1054,8 @@ button {
 .error .btn { display: inline-flex; align-items: center; height: 44px; padding: 0 20px; border-radius: 12px; font-size: var(--fs-body); font-weight: 600; }
 .error .btn.primary { background: var(--ink); color: #fff; }
 .error .btn.ghost { background: var(--bg-alt); color: var(--ink); }
+
+/* Portrait tablets: a full-height hero leaves a tall empty band, so fit it to its content */
+@media (orientation: portrait) and (min-width: 600px) {
+  .hero { min-height: 0; }
+}
